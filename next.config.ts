@@ -1,0 +1,26 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+  allowedDevOrigins: [
+    'http://192.168.5.220:3000',
+    'http://localhost:3000',
+  ],
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'www.viewsurf.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.windy.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images-webcams.windy.com',
+      },
+    ],
+  },
+};
+
+module.exports = nextConfig;
