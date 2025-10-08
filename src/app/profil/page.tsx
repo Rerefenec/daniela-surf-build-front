@@ -162,8 +162,8 @@ export default function ProfilePage() {
       delete body.password;
     }
 
-    const res = await fetch(`${API_URL}/profile`, {
-      method: "PUT",
+    const res = await fetch(`${API_URL}/change-profile`, {
+      method: "POST",
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${localStorage.getItem("accessToken")}`,
@@ -274,7 +274,7 @@ export default function ProfilePage() {
             <div className="bg-gray-50 rounded-lg p-5 shadow-inner space-y-6">
               <div className="flex flex-col space-y-4 md:space-y-6">
                 {[
-                  { label: "Nom d'utilisateur", field: "username" },
+                  { label: "Nom d'utilisateur", field: "utilisateur" },
                   { label: "Mot de passe", field: "password" },
                   { label: "Email", field: "email" },
                   { label: "Prénom", field: "prenom" },
